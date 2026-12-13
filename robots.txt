@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://walli3336-ctrl.github.io/Wallisilva/sitemap.xml
