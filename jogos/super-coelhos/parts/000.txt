@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Cômodoverso dos Super Coelhos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
+input,textarea,select{-webkit-user-select:text;user-select:text}
+button:focus-visible,input:focus-visible{outline:3px solid #ffd166;outline-offset:2px}
+html,body{margin:0;height:100%;overflow:hidden}
+body{font-family:Nunito,system-ui,sans-serif;background:#123b2e;color:#243024;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button{font-family:inherit;cursor:pointer;min-height:36px}
+input{font-family:inherit;min-height:36px}
+#app{position:fixed;inset:0;display:flex;flex-direction:column}
+/* ---------- tela inicial ---------- */
+#start{position:absolute;inset:0;z-index:40;overflow-y:auto;background:radial-gradient(1100px 600px at 80% -10%,#2e7d5b 0,transparent 60%),radial-gradient(800px 500px at 0 110%,#f4a25933 0,transparent 55%),linear-gradient(160deg,#0e3527,#17573f 55%,#1d6a4a);color:#fff}
+.startWrap{max-width:1060px;margin:0 auto;padding:18px 16px 34px;display:grid;grid-template-columns:1.25fr .75fr;gap:20px;align-items:start}
+.startTitle{font-family:"Baloo 2",Nunito,system-ui,sans-serif;font-size:clamp(30px,5.4vw,52px);line-height:1.02;margin:6px 0 4px;text-shadow:0 3px 0 #0003}
+.startTitle .hl{color:#ffd166}
+.startSub{margin:0 0 14px;font-weight:800;color:#d9f2e2;font-size:15px;max-width:52ch}
+.creator{background:#fffdf6;color:#243024;border-radius:22px;padding:16px;box-shadow:0 18px 40px #0006}
+.creatorGrid{display:grid;grid-template-columns:190px 1fr;gap:14px;align-items:start}
+.previewBox{background:linear-gradient(180deg,#bfe8ff,#e8f9e9 70%,#b7e4a8);border-radius:18px;display:flex;flex-direction:column;align-items:center;padding:8px 4px 6px;border:3px solid #e7dcc3}.previewBox .rowBtns .btn{padding:6px 9px;font-size:12px}
+#preview{width:170px;height:230px}
+#previewName{font-family:"Baloo 2",Nunito,sans-serif;font-weight:800;font-size:17px;margin-top:-6px}
+.lbl{font-family:"Baloo 2",Nunito,sans-serif;font-weight:800;font-size:14px;margin:12px 0 6px;color:#17573f}
+.lbl:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+#mascotChips .chip{padding:5px 10px;font-size:12.5px}
+.chip{border:2px solid #d8cdb2;background:#fff;border-radius:999px;padding:7px 13px;font-weight:900;font-size:13.5px;color:#4a4232}
+.chip.on{background:#17573f;color:#fff;border-color:#17573f}
+.swatches{display:flex;flex-wrap:wrap;gap:8px}
+.sw{width:38px;height:38px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #d8cdb2;padding:0}
+.sw.on{box-shadow:0 0 0 3px #17573f;transform:scale(1.1)}
+#nameInput{width:100%;border:2px solid #d8cdb2;border-radius:12px;padding:9px 12px;font-weight:800;font-size:16px}
+#enterBtn{width:100%;margin-top:16px;position:sticky;bottom:10px;z-index:5;border:0;border-radius:16px;padding:15px;font-family:"Baloo 2",Nunito,sans-serif;font-size:21px;font-weight:800;color:#fff;background:linear-gradient(180deg,#f2792f,#e85d1f);box-shadow:0 6px 0 #a83e0e,0 14px 26px #0005}
+#enterBtn:active{transform:translateY(4px);box-shadow:0 2px 0 #a83e0e}
+#newGameBtn{display:none;width:100%;margin-top:9px;border:2px solid #d8cdb2;border-radius:14px;padding:10px;font-weight:900;font-size:14px;background:#fff;color:#5a4a22;min-height:44px}
+#saveNote{display:none;margin-top:9px;font-size:13px;font-weight:800;color:#17573f;text-align:center}
+.coverSide{display:flex;flex-direction:column;align-items:center;gap:12px;padding-top:8px}
+.coverSide img.cover{width:min(250px,62vw);border-radius:10px;box-shadow:0 2
